@@ -48,5 +48,10 @@
     "season": "seche",
     "year": 2026,
     "file": "TURBIDITE_SECHE_2026_11.png"
+  },
+  {
+    "season": "seche",
+    "year": 2027,
+    "file": "TURBIDITE_SECHE_2027.png"
   }
 ]
